@@ -37,6 +37,8 @@ threat model) and §10 (kill/pivot rules).
 docs/
   09_IDEA_SPEC.md          approved research spec (v3) — the contract for Process 2
   HANDOFF_AND_BOUNDARY.md  what is prepared vs what the team must implement; the assistant boundary
+  ARTIFACT_CONTRACT.md     data/artifact the attack side must emit so the measurement/defense/write-up
+                           side (A1–A8) can run; required record + result + manifest + scoring formats
 ```
 
 ## Pointers
